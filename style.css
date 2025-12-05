@@ -1,0 +1,281 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+.logo{
+    margin-left: 100px;
+    height: 150px;
+    width: 100px;
+}
+header{
+    width: 100%;
+    padding: 25px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 32px;
+    font-weight: 700;
+    color: #4ab584;
+}
+
+
+
+nav{
+    margin-top: -135px;
+    margin-right:100px ;
+
+}
+
+nav a{
+    margin: 0 5px;
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    margin-left: 30px;
+    /*gap: 50px;*/
+
+    /*margin-top: -25px;*/
+
+    /*width: 100px;*/
+
+}
+
+  a select {
+    /*text-decoration: none;*/
+    border: none;
+    outline: none;
+
+}
+
+ .login{
+    margin-right: 30px;
+    
+    padding: 10px 15px;
+    background: #4ab584;
+    border: none;
+    border-radius: 18px;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    /*margin-right:200px ;*/
+
+}
+
+.signup{
+    /*margin-right: 30px;*/
+    
+    padding: 10px 15px;
+    background: #4ab584;
+    border: none;
+    border-radius: 18px;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    margin-right: 30px;
+    /*margin-right:200px ;*/
+
+}
+.left{
+    margin-top: -40px;
+}
+
+
+.left h1 {
+    height: 132px;
+    width: 644px;
+    top: 210px;
+   /*width: 150px;*/
+     margin-left: 450px;
+     text-align: center;
+     font-size: 40px;
+
+   
+}
+
+.left1{
+    
+     margin-left: 35px;
+     text-align: center;
+     font-size: 10px;
+}
+
+.set{
+    align-items: center;
+    text-align: center;
+    margin-left: 55px;
+    margin-top:35px;
+}
+
+.set img{
+    height: 50px;
+    width: 150px;
+
+   }
+
+   .place{
+    margin-left: 200px;
+    margin-top: 300px;
+     position: absolute;
+   }
+
+.place img{
+     height: 400px;
+     width: 650px;
+}
+
+.place2{
+    margin-left: 700px;
+    position: absolute;
+    
+   }
+
+.place2 img{
+     height: 400px;
+     width: 650px;
+
+}
+
+.container{
+    display: flex;
+    position: relative;
+    margin-top: 50px;
+}
+
+.topic{
+    text-align: center;
+    align-items: center;
+    font-size: 20px;
+    margin-top: 750px;
+}
+
+.topic p{
+    font-size: 25px;
+}
+
+.container1{
+    display: flex;
+     margin-top: 150px;
+}
+
+.place3{
+    margin-left: 45px;
+    height: 90px;
+}
+
+.place4{
+    margin-left: 75px;
+}
+
+.place5{
+    margin-left: 105px;
+}
+
+.services{
+    text-align: center;
+    align-items: center;
+    font-size: 20px;
+    margin-top: 140px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a, nav select, nav button {
+        margin: 5px 10px;
+        display: inline-block;
+    }
+
+    .left h1 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .left1 h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .set img {
+        width: 80%;
+        display: block;
+        margin: auto;
+    }
+}
+
+
+
+
+
+   
+
+/*@media (max-width: 480px) {
+
+    header {
+        padding: 15px;
+    }
+
+    .logo img {
+        width: 120px;
+    }
+
+    nav {
+        display: block;
+        text-align: center;
+    }
+
+    nav a, nav select {
+        display: block;
+        margin: 8px 0;
+    }
+
+    .login, .signup {
+        display: block;
+        width: 90%;
+        margin: 8px auto;
+    }
+
+    .left h1 {
+        font-size: 26px;
+        line-height: 34px;
+        text-align: center;
+    }
+
+    .left1 h2 {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .set img {
+        width: 100%;
+    }
+}
+*/
